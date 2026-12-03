@@ -50,9 +50,33 @@
   padding: 0.5rem 1rem;
 }
 
-// Left-align the date badge and location in each CV entry. The core template
-// centres them on each other but left-aligns the pair in the column, so entries
-// with longer locations (e.g. "San Francisco, CA") sat further right than others.
-.cv .date-column {
-  text-align: left;
+// Centre the date badge and location in the CV date column. The core template
+// sizes the column at 1/6 of the row and shifts it 15px left, so longer
+// locations (e.g. "San Francisco, CA") overflowed and the pair drifted off
+// centre. From the breakpoint where dates sit beside the text, give the column
+// a fixed width that fits the longest location, centre its contents, and let the
+// table fill it so the divider lines are the same length in every entry.
+@media (min-width: 576px) {
+  .cv .date-column {
+    flex: 0 0 125px;
+    max-width: 125px;
+    width: 125px;
+    padding-left: 0;
+    padding-right: 0;
+    transform: translateY(-5px);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  .cv .date-column .table-cv {
+    width: 100%;
+  }
+
+  .cv .date-column + div {
+    flex: 1 1 0;
+    max-width: none;
+    min-width: 0;
+  }
 }
