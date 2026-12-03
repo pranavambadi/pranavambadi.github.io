@@ -5,6 +5,7 @@ date: 2026-12-02 10:00:00-0700
 description: why this site exists and what I plan to write about
 tags: meta
 categories: personal
+published: false # draft; remove this line to publish
 ---
 
 Welcome! This is where I'll share my research, code, and notes as I go.
