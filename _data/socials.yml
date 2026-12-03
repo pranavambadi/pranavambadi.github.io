@@ -4,7 +4,7 @@ email: mail@pranavambadi.com
 github_username: pranavambadi
 linkedin_username: pranav-ambadi # the part after linkedin.com/in/
 research_gate_profile: Pranav_Ambadi # the part after researchgate.net/profile/
-scholar_userid: hH8Q6vgAAAAJ&hl # from your Google Scholar URL: ...citations?user=THIS_PART
+scholar_userid: hH8Q6vgAAAAJ # from your Google Scholar URL: ...citations?user=THIS_PART
 orcid_id: 0000-0002-0959-4816
 # Custom entry (alphaXiv isn't a jekyll-socials built-in): logo, title, url.
 alphaxiv:
