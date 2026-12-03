@@ -7,9 +7,9 @@ cv:
     - network: GitHub
       username: pranavambadi
     - network: LinkedIn
-      username: pranav_ambadi
-    - network: ResearchGate
       username: pranav-ambadi
+    - network: ResearchGate
+      username: Pranav_Ambadi
 
   sections:
     Summary:
