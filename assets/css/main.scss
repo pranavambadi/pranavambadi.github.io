@@ -49,3 +49,10 @@
 .cv .list-group-item {
   padding: 0.5rem 1rem;
 }
+
+// Left-align the date badge and location in each CV entry. The core template
+// centres them on each other but left-aligns the pair in the column, so entries
+// with longer locations (e.g. "San Francisco, CA") sat further right than others.
+.cv .date-column {
+  text-align: left;
+}

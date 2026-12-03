@@ -20,8 +20,7 @@ cv:
         location: Tempe, AZ
         area: Auditory and Language Neuroscience
         studyType: Ph.D.
-        start_date: 2018-08
-        end_date: 2025-05
+        date: 2025-05
         highlights:
           - "Dissertation: Functional Significance of Pre-Speech Motor Cortical Activity"
           - "Committee: Dr. Ayoub Daliri (Chair), Dr. Julie Liss, Dr. Visar Berisha"
@@ -30,13 +29,13 @@ cv:
         location: Tempe, AZ
         area: Speech and Hearing Science
         studyType: M.S. with Distinction
-        end_date: 2025
+        date: 2025-05
 
       - institution: University of California, Berkeley
         location: Berkeley, CA
         area: Molecular and Cellular Biology (Emphasis in Neurobiology) and Cognitive Science
         studyType: B.A., Double Major
-        end_date: 2017
+        date: 2017-05
 
     Experience:
       - company: Mastek-Innerstep
