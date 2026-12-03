@@ -80,3 +80,32 @@
     min-width: 0;
   }
 }
+
+// Same fixed-width, centred column for the venue badges on the publications page.
+// The theme's col-sm-2 shrinks below the badge width on tablets and clips long
+// venue names ("Ph.D. Thesis", "Front. Neurol."). The left gutter is kept so the
+// badges line up with the page edge.
+@media (min-width: 576px) {
+  .publications ol.bibliography .abbr {
+    flex: 0 0 140px;
+    max-width: 140px;
+    width: 140px;
+    padding-right: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  .publications ol.bibliography .abbr + div {
+    flex: 1 1 0;
+    max-width: none;
+    min-width: 0;
+  }
+}
+
+// The custom alphaXiv social icon is a black PNG; the font icons beside it follow
+// --global-text-color, so lighten it to match in dark mode.
+html[data-theme="dark"] .contact-icons img[src$="/alphaxiv.png"] {
+  filter: invert(91%);
+}

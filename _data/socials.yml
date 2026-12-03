@@ -1,10 +1,15 @@
 # Social links shown on the home page (order here = order on the page).
 # TODO: fill in the placeholders, or delete any line you don't want to show.
-email: pambadi@icloud.com
+email: mail@pranavambadi.com
 github_username: pranavambadi
 linkedin_username: pranav-ambadi # the part after linkedin.com/in/
 research_gate_profile: Pranav_Ambadi # the part after researchgate.net/profile/
 scholar_userid: hH8Q6vgAAAAJ&hl # from your Google Scholar URL: ...citations?user=THIS_PART
 orcid_id: 0000-0002-0959-4816
+# Custom entry (alphaXiv isn't a jekyll-socials built-in): logo, title, url.
+alphaxiv:
+  logo: /assets/img/alphaxiv.png
+  title: alphaXiv
+  url: https://www.alphaxiv.org/@pranav-ambadi
 cv_pdf: /assets/pdf/Pranav_Ambadi_CV.pdf
 rss_icon: true
