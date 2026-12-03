@@ -1,7 +1,14 @@
 name: Render a CV
-# Push trigger disabled: _data/cv.yml uses al-folio's extended CV format (studyType, awarder, icon, ...),
-# which RenderCV's strict validator rejects. The site serves assets/pdf/Pranav_Ambadi_CV.pdf instead.
 on:
+  push:
+    branches:
+      - main
+      - master
+    paths:
+      - "_data/cv.yml"
+      - "assets/rendercv/design.yaml"
+      - "assets/rendercv/locale.yaml"
+      - "assets/rendercv/settings.yaml"
   workflow_call:
   workflow_dispatch:
 permissions:

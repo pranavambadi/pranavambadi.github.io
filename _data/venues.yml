@@ -1,9 +1,18 @@
-"AJP":
-  url: https://aapt.scitation.org/journal/ajp
-  color: "#00369f"
+"Interspeech":
+  url: https://www.isca-archive.org/
+  color: "#2a6f97"
 
-"PhysRev":
-  url: https://journals.aps.org/
+"ICASSP":
+  url: https://signalprocessingsociety.org/
+  color: "#00629b"
 
-"Vision":
-  color: "#009f36"
+"Front. Neurol.":
+  url: https://www.frontiersin.org/journals/neurology
+  color: "#d6232a"
+
+"arXiv":
+  url: https://arxiv.org/
+  color: "#b31b1b"
+
+#"Ph.D. Thesis":
+#  color: "#8c1d40"
