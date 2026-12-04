@@ -105,10 +105,13 @@
 }
 
 // The custom alphaXiv social icon is a black PNG; the font icons beside it follow
-// --global-text-color, so lighten it to match in dark mode.
+// --global-text-color, so lighten it to match in dark mode. The deploy's PurgeCSS
+// step can't see data-theme (set by JavaScript), so tell it to keep this rule.
+/*! purgecss start ignore */
 html[data-theme="dark"] .contact-icons img[src$="/alphaxiv.png"] {
   filter: invert(91%);
 }
+/*! purgecss end ignore */
 
 // Hide a paper's Google Scholar badge until it has been cited. The count comes from
 // _data/citations.yml (refreshed by the update-citations workflow), so the badge
