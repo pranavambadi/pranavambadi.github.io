@@ -6,6 +6,7 @@
 % To add an "ABS" button, paste the paper's abstract into an abstract = {...} field.
 % To add a "PDF" button, add pdf = {https://...} (a public copy), or put the file in
 %   assets/pdf/ and add pdf = {filename.pdf}.
+% google_scholar_id = {...} links the citation badge to _data/citations.yml (updated by a workflow).
 % To add a "CODE" button, add code = {https://github.com/...}.
 
 @inproceedings{xu2026automatic,
@@ -20,6 +21,7 @@
   address     = {Sydney, Australia},
   doi         = {10.21437/Interspeech.2026-1233},
   html        = {https://doi.org/10.21437/Interspeech.2026-1233},
+  google_scholar_id = {2osOgNQ5qMEC},
   pdf         = {https://www.isca-archive.org/interspeech_2026/xu26n_interspeech.pdf},
   abstract    = {The Cookie Theft picture description task is widely used to assess cognitive--linguistic abilities. Analyzing how speakers progress through the 23 content information units (CIUs) in the picture provides insight into the informational relevance and efficiency of their descriptions. Although prior CIU-based studies have shown effectiveness in distinguishing cognitively impaired speakers, they largely rely on manual annotation and focus on spatial CIU distributions, leaving temporal narrative dynamics underexplored. We propose an automated framework for identifying CIUs from picture descriptions and modeling transitions between CIUs as a temporal graph. Graph-based features are extracted to characterize narrative organization and temporal dynamics, and a visualization is designed to illustrate how speakers traverse picture content over time. The framework extends CIU-based analysis beyond spatio-semantic representations and offers a scalable approach for assessing cognitive abilities.}
 }
@@ -35,6 +37,7 @@
   arxiv       = {2510.05128},
   doi         = {10.48550/arXiv.2510.05128},
   note        = {Preprint},
+  google_scholar_id = {9yKSN-GCB0IC},
   pdf         = {https://arxiv.org/pdf/2510.05128},
   abstract    = {Current methods for automated assessment of cognitive-linguistic impairment via picture description often neglect the visual narrative path - the sequence and locations of elements a speaker described in the picture. Analyses of spatio-semantic features capture this path using content information units (CIUs), but manual tagging or dictionary-based mapping is labor-intensive. This study proposes a BERT-based pipeline, fine tuned with binary cross-entropy and pairwise ranking loss, for automated CIU extraction and ordering from the Cookie Theft picture description. Evaluated by 5-fold cross-validation, it achieves 93% median precision, 96% median recall in CIU detection, and 24% sequence error rates. The proposed method extracts features that exhibit strong Pearson correlations with ground truth, surpassing the dictionary-based baseline in external validation. These features also perform comparably to those derived from manual annotations in evaluating group differences via ANCOVA. The pipeline is shown to effectively characterize visual narrative paths for cognitive impairment assessment, with the implementation and models open-sourced to public.}
 }
@@ -52,6 +55,7 @@
   doi         = {10.1109/ICASSP49660.2025.10890726},
   html        = {https://doi.org/10.1109/ICASSP49660.2025.10890726},
   arxiv       = {2502.01685},
+  google_scholar_id = {u-x6o8ySG0sC},
   pdf         = {https://arxiv.org/pdf/2502.01685},
   abstract    = {Existing methods for analyzing linguistic content from picture descriptions for assessment of cognitive-linguistic impairment often overlook the participant's visual narrative path, which typically requires eye tracking to assess. Spatio-semantic graphs are a useful tool for analyzing this narrative path from transcripts alone, however they are limited by the need for manual tagging of content information units (CIUs). In this paper, we propose an automated approach for estimation of spatio-semantic graphs (via automated extraction of CIUs) from the Cookie Theft picture commonly used in cognitive-linguistic analyses. The method enables the automatic characterization of the visual semantic path during picture description. Experiments demonstrate that the automatic spatio-semantic graphs effectively differentiate between cognitively impaired and unimpaired speakers. Statistical analyses reveal that the features derived by the automated method produce comparable results to the manual method, with even greater group differences between clinical groups of interest. These results highlight the potential of the automated approach for extracting spatio-semantic features in developing clinical speech models for cognitive impairment assessment.}
 }
@@ -83,6 +87,7 @@
   publisher   = {Frontiers Media SA},
   doi         = {10.3389/fneur.2021.795374},
   html        = {https://doi.org/10.3389/fneur.2021.795374},
+  google_scholar_id = {u5HHmVD_uO8C},
   pdf         = {https://www.frontiersin.org/journals/neurology/articles/10.3389/fneur.2021.795374/pdf},
   abstract    = {Clinical assessments often use complex picture description tasks to elicit natural speech patterns and magnify changes occurring in brain regions implicated in Alzheimer's disease and dementia. As The Cookie Theft picture description task is used in the largest Alzheimer's disease and dementia cohort studies available, we aimed to create algorithms that could characterize the visual narrative path a participant takes in describing what is happening in this image. We proposed spatio-semantic graphs, models based on graph theory that transform the participants' narratives into graphs that retain semantic coherence and order and encode the visuospatial information between content units in the image. The resulting graphs differ between Cognitively Impaired and Unimpaired participants in several important ways. Cognitively Impaired participants consistently scored higher on features that are heavily associated with symptoms of cognitive decline, including repetition, evidence of short-term memory lapses, and generally disorganized narrative descriptions, while Cognitively Unimpaired participants produced more efficient narrative paths. These results provide evidence that spatio-semantic graph analysis of these tasks can generate important insights into a participant's cognitive performance that cannot be generated from semantic analysis alone.}
 }
