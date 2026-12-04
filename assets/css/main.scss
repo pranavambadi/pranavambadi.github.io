@@ -109,3 +109,10 @@
 html[data-theme="dark"] .contact-icons img[src$="/alphaxiv.png"] {
   filter: invert(91%);
 }
+
+// Hide a paper's Google Scholar badge until it has been cited. The count comes from
+// _data/citations.yml (refreshed by the update-citations workflow), so the badge
+// appears by itself once the count is above zero.
+.publications .badges a:has(img[alt="0 Google Scholar citations"]) {
+  display: none;
+}
