@@ -1,0 +1,15 @@
+#!/usr/bin/env bash
+# Render the PDF CV from _data/cv.yml with RenderCV, the same way the "Render a CV"
+# GitHub workflow does. Output goes to assets/rendercv/rendercv_output/.
+# The first run creates .venv/ (gitignored) and installs RenderCV, which needs internet.
+set -euo pipefail
+cd "$(dirname "$0")/.."
+
+if [ ! -x .venv/bin/rendercv ]; then
+  python=$(command -v python3.12 || command -v python3.13 || command -v python3.14 || command -v python3)
+  "$python" -m venv .venv
+  .venv/bin/pip install --quiet "rendercv[full]"
+fi
+
+.venv/bin/rendercv render _data/cv.yml --settings assets/rendercv/settings.yaml
+rm -f assets/rendercv/rendercv_output/*.typ

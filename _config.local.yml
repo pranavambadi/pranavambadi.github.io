@@ -1,0 +1,24 @@
+# Local-only settings, layered on top of _config.yml by bin/dev.
+# The live site (GitHub Actions) never reads this file.
+
+# Use local copies of Bootstrap, Font Awesome, Google Fonts, MathJax, etc. instead of CDNs.
+# The first build while online downloads them into assets/libs/ (gitignored);
+# after that, builds and the served pages work without internet.
+third_party_libraries:
+  download: true
+
+  # The icon-font stylesheets load their font files from ../webfonts/ and ../fonts/
+  # relative to themselves, so fetch those files into the matching folders.
+  fontawesome:
+    url:
+      fonts: "https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@{{version}}/webfonts/"
+    local:
+      fonts: "../webfonts/"
+  academicons:
+    url:
+      fonts: "https://cdn.jsdelivr.net/npm/academicons@{{version}}/fonts/"
+    local:
+      fonts: "../fonts/"
+
+# Skip the RSS/external post fetching, which needs internet on every build.
+external_sources: []
