@@ -19,6 +19,3 @@ third_party_libraries:
       fonts: "https://cdn.jsdelivr.net/npm/academicons@{{version}}/fonts/"
     local:
       fonts: "../fonts/"
-
-# Skip the RSS/external post fetching, which needs internet on every build.
-external_sources: []

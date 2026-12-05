@@ -21,7 +21,7 @@ announcements:
   limit: 5
 
 latest_posts:
-  enabled: false # re-enable along with the blog page
+  enabled: true
   scrollable: true
   limit: 3
 ---
