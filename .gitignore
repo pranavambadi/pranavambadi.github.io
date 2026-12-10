@@ -15,7 +15,9 @@ node_modules/
 output/playwright/
 test-results/
 vendor
-_posts/drafts/
+# private drafts (_drafts is a link to a synced folder; no trailing slash, or git would commit the link)
+_drafts
+_posts/drafts
 
 # Python bytecode from bin/ helper scripts
 __pycache__/

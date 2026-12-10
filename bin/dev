@@ -4,6 +4,7 @@
 #
 #   bin/dev            serve with live reload (Ctrl+C to stop)
 #   bin/dev --unpublished   also show posts marked published: false
+#   bin/dev --drafts --unpublished   also show drafts from _drafts/
 set -euo pipefail
 cd "$(dirname "$0")/.."
 
